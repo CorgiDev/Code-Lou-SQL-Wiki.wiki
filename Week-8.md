@@ -5,5 +5,6 @@
 ## Treehouse courses due this week
 - []()
 
-## Treehouse courses due by next class
+## Optional Treehouse Courses
+
 - []()
